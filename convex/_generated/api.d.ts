@@ -9,6 +9,7 @@
  */
 
 import type * as prs from "../prs.js";
+import type * as telegram from "../telegram.js";
 
 import type {
   ApiFromModules,
@@ -18,6 +19,7 @@ import type {
 
 declare const fullApi: ApiFromModules<{
   prs: typeof prs;
+  telegram: typeof telegram;
 }>;
 
 /**

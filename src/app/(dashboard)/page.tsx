@@ -23,7 +23,7 @@ export default async function DashboardPage() {
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 p-6 w-full">{repos.map((repo: any) => (
                     <Link href={`${repo.full_name}`} key={repo.id}>
                         <Card className="w-full h-full">
-                            <CardHeader>th
+                            <CardHeader>
                                 <CardTitle>{repo.name}</CardTitle>
                                 <CardDescription>{repo.description || "No Description provided"}</CardDescription>
                             </CardHeader>
