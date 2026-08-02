@@ -21,7 +21,7 @@ export default async function DashboardPage() {
         <div className="w-full">Dashboard
             <div className="flex flex-col gap-4 w-full">
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 p-6 w-full">{repos.map((repo: any) => (
-                    <Link href={`${repo.full_name}`} key={repo.id}>
+                    <Link href={`/${repo.full_name}`} key={repo.id}>
                         <Card className="w-full h-full">
                             <CardHeader>
                                 <CardTitle>{repo.name}</CardTitle>
